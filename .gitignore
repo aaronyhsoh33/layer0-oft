@@ -1,0 +1,28 @@
+node_modules
+.env
+local.env
+coverage
+coverage.json
+typechain
+typechain-types
+deployments/
+yarn.lock
+package-lock.json
+# Hardhat files
+cache
+artifacts
+
+
+# LayerZero specific files
+.layerzero
+
+# foundry test compilation files
+out
+lcov.info
+
+# pnpm
+pnpm-error.log
+
+# Editor and OS files
+.DS_Store
+.idea
